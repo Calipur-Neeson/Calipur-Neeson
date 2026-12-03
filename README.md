@@ -4,13 +4,20 @@
   <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Banner.png" width="100%" />
 </p>
 I'm a Game Programmer working with Unity and Godot, with a focus on gameplay programming and system development.
-Currently focused on game programming, with a strong interest in gameplay mechanics, performance optimization, and independent game development.
-
-# Tools & Softwares:
-<img src='https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Unity.svg' alt='unity' height='40'>  <img src='https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Godot.svg' alt='godot' height='40'>
+Currently working on inde game development.
 
 # Social Links
 [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Calipur-Neeson)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/hanlin-ni-倪翰林-561318328/)  
+
+<br />
+<br />
+
+---
+
+# Selected Work
+## 🎮 Cry( ) Still
+
+
 
 <br />
 <br />
@@ -71,7 +78,7 @@ Key Responsibilities：
 
 **Resources**
 - **[🎬 YouTube Video](https://www.youtube.com/watch?v=tL8uUxcMt5k)**
-- **[📄 Read My Thesis]()**
+- **[📄 Read My Thesis](https://www.theseus.fi/handle/11111/410456)**
 - **[💻 Source Code](https://github.com/Calipur-Neeson/Unity_DOTS_Tutorial_SimpleTrafficStimulation.git)**
 
 <br />
