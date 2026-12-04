@@ -85,22 +85,16 @@ Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, a
 
 <details>
   <summary>—————— More Details about My Works ——————</summary>
-  
-### Gameplay Development
 
+<details>
+  <summary>▸ Player Controller & State Machine</summary>
 
+Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
 
-6. Screenshots & Gameplay
+I created a custom state machine using a base BasePlayerState class with dedicated Enter(), Exit(), PreUpdate(), and Update() methods. State transitions are handled through ChangePlayerState(), while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
 
-Gameplay Trailer
+</details>
 
-<p align="center">
-  <a href="YOUR_YOUTUBE_LINK">
-    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg" width="85%" />
-  </a>
-</p>
-
-Screenshots
 
 <p align="center">
   <img src="YOUR_IMAGE_1" width="49%" />
