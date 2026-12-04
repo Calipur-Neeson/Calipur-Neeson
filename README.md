@@ -45,9 +45,32 @@ Currently working on inde game development.
     <img src="https://img.shields.io/badge/Steam--Publishing-green" />
 </p>
 
-1. Project Overview
-2. 
-Team Size: [5]      Development Period: [3.5 months]      Release: [15th December 2026]
+### Project Overview
+
+<p align="center">
+  <strong>Team Size</strong> · 5 Members
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Development Period</strong> · 3.5 Months
+  &nbsp;&nbsp;|&nbsp;&nbsp;
+  <strong>Release Date</strong> · 15 December 2026
+</p>
+
+<table align="center">
+  <tr>
+    <td align="center" width="180">
+      <strong>TEAM SIZE</strong><br>
+      5 Members
+    </td>
+    <td align="center" width="180">
+      <strong>DEVELOPMENT</strong><br>
+      3.5 Months
+    </td>
+    <td align="center" width="180">
+      <strong>RELEASE DATE</strong><br>
+      15 December 2026
+    </td>
+  </tr>
+</table>
 
 Cryo Still is a 3D adventure game set in frozen ruins, where heat is your most valuable resource.
 Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, and find your way out before the cold takes over.
