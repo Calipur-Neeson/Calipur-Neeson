@@ -101,7 +101,7 @@ Screenshots
 
 </details>
 
-### What I Learned
+### Personal Insights
 
 - **Beyond Programming:** This project helped me understand that game development goes far beyond writing code. Being involved in marketing, social media content creation, and Steam publishing gave me a broader perspective on how different aspects of game development connect to bring a game to players.
 
@@ -110,8 +110,8 @@ Screenshots
 - **Understanding Indie Development:** Experiencing the complete journey from development to Steam release gave me a much deeper understanding of indie game development. It showed me the challenges behind bringing a game to market and strengthened my motivation to pursue my long-term goal of becoming an independent game developer.
 
 <p align="center">
-  <a href="YOUR_STEAM_LINK">
-    <img src="https://img.shields.io/badge/PLAY%20ON-STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white" />
+  <a href="https://store.steampowered.com/app/5571110/Cry_Still/">
+    <img src="https://img.shields.io/badge/PLAY%20ON-STEAM-171A21?style=for-the-badge&logo=steam&logoColor=whit" />
   </a>
 </p>
 
