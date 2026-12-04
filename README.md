@@ -11,7 +11,7 @@ Currently working on inde game development.
   <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="40">
 </a>
 <a href="https://www.linkedin.com/in/hanlin-ni-倪翰林-561318328/">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="40">
+  <img src="<i class="fa-brands fa-linkedin fa-width-auto" style="color: rgb(44, 152, 237);"></i>" height="40">
 </a> 
 
 <br />
