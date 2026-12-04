@@ -7,7 +7,12 @@ I'm a Game Programmer working with Unity and Godot, with a focus on gameplay pro
 Currently working on inde game development.
 
 # Social Links
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/Calipur-Neeson)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/hanlin-ni-倪翰林-561318328/)  
+<a href="https://github.com/Calipur-Neeson">
+  <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" height="40">
+</a>
+<a href="https://www.linkedin.com/in/hanlin-ni-倪翰林-561318328/">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" alt="LinkedIn" height="40">
+</a> 
 
 <br />
 <br />
