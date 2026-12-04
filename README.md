@@ -99,19 +99,15 @@ Screenshots
   <img src="YOUR_IMAGE_4" width="49%" />
 </p>
 
-7. What I Learned
+</details>
 
-Working on Cryo Still gave me the opportunity to experience a much broader part of game development beyond programming.
+### What I Learned
 
-End-to-End Game Development: Gained experience throughout the development process, from gameplay implementation to preparing a game for release.
+- **Beyond Programming:** This project helped me understand that game development goes far beyond writing code. Being involved in marketing, social media content creation, and Steam publishing gave me a broader perspective on how different aspects of game development connect to bring a game to players.
 
-Independent Problem Solving: Took ownership of the programming side and solved technical challenges across different gameplay systems.
+- **Taking Ownership:** As the team's sole programmer, I learned to take responsibility for the entire technical side of the project. From making technical decisions to solving unexpected problems and implementing gameplay systems, I became more confident in working independently and taking ownership of my work.
 
-Steam Publishing: Learned how to configure, manage, and publish a game through Steamworks.
-
-Marketing & Communication: Gained practical experience in social media content creation and promoting an indie game.
-
-Cross-functional Development: Developed a better understanding of how programming, game design, marketing, and publishing work together.
+- **Understanding Indie Development:** Experiencing the complete journey from development to Steam release gave me a much deeper understanding of indie game development. It showed me the challenges behind bringing a game to market and strengthened my motivation to pursue my long-term goal of becoming an independent game developer.
 
 <p align="center">
   <a href="YOUR_STEAM_LINK">
@@ -122,7 +118,6 @@ Cross-functional Development: Developed a better understanding of how programmin
 <br />
 <br />
 
-</details>
 ---
 
 # Internship Experiences — Hovi (Finland)
