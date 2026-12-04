@@ -87,11 +87,11 @@ Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, a
   <summary>—————— More Details about My Works ——————</summary>
 <br />
 <details>
-  <summary>▸ Player Controller & State Machine</summary>
+  <summary>▸—— Player Controller & State Machine ——</summary>
 
 Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
 
-I created a custom state machine using a base 'BasePlayerState' class with dedicated 'Enter()', 'Exit()', 'PreUpdate()', and 'Update()' methods. State transitions are handled through 'ChangePlayerState()' frome 'Player', while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
 
 </details>
 
