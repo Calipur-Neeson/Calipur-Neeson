@@ -17,7 +17,146 @@ Currently working on inde game development.
 # Selected Work
 ## 🎮 Cry( ) Still
 
+<p align="center">
+    <img src="https://img.shields.io/badge/Genre-Adventure-blue" />
+    <img src="https://img.shields.io/badge/Explorsion-blue" />
+    <img src="https://img.shields.io/badge/3D-blue" />
+    <img src="https://img.shields.io/badge/Third_Person-blue" />
+    <img src="https://img.shields.io/badge/Enviromental_Puzzle-blue" />
+    <img src="https://img.shields.io/badge/Stealth-blue" />
+    <img src="https://img.shields.io/badge/Platformer-blue" />
+</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Engine-Godot-478CBF" />
+  <img src="https://img.shields.io/badge/Language-GDScript-355570" />
+  <img src="https://img.shields.io/badge/Platform-PC-lightgrey" />
+  <img src="https://img.shields.io/badge/Status-Steam--Released-success" />
+</p>
+
+<p align="center">
+    <img src="https://img.shields.io/badge/Role-Lead_Programmer-green" />
+    <img src="https://img.shields.io/badge/Marketing-green" />
+    <img src="https://img.shields.io/badge/Steam--Publishing-green" />
+</p>
+
+1. Project Overview
+2. 
+Team Size: [5]      Development Period: [3.5 months]      Release: [15th December 2026]
+
+Cryo Still is a 3D adventure game set in frozen ruins, where heat is your most valuable resource.
+Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, and find your way out before the cold takes over.
+
+**My Contribution**
+- **Gameplay Programming:** Designed and implemented the core gameplay mechanics and player systems using Godot.
+- **System Development:** Developed game systems including heat management, enemy AI, interaction, save/load, and game progression.
+- **Marketing & Promotion:** Managed the game's Instagram account and created promotional content.
+- **Steam Publishing:** Configured and maintained the Steam store page, managed Steamworks settings, and handled build uploads and release preparation.
+
+As the team's sole programmer, I was responsible for all gameplay programming and system implementation. Beyond development, I also took part in the game's marketing, social media content creation, and Steam publishing process.
+
+My responsibilities covered three main areas:
+
+Gameplay and system development
+
+Marketing and promotional content creation
+
+Steam store management and release preparation
+
+3. Gameplay Development
+
+Responsible for the implementation of all gameplay mechanics and core game systems.
+
+Player Mechanics
+
+Player movement and state machine
+
+Climbing, vaulting, hanging, and jumping mechanics
+
+Player interactions and environmental interactions
+
+Gameplay Systems
+
+Heat resource management
+
+Enemy AI and sound-based detection
+
+Save and load system
+
+Tutorial system and gameplay progression
+
+Game state and scene management
+
+UI systems and localization
+
+Technical Implementation
+
+Godot signals and event-driven architecture
+
+AnimationPlayer-based gameplay and cinematic sequences
+
+Shader-based visual effects and interaction outlines
+
+4. Marketing & Promotion
+
+Contributed to the game's marketing and online presence.
+
+Social Media Management: Managed the game's Instagram account.
+
+Content Creation: Created gameplay videos, promotional visuals, and social media posts.
+
+Game Promotion: Presented gameplay features and shared development updates to attract potential players.
+
+5. Steam Publishing
+
+Managed the game's Steam publishing workflow through Steamworks.
+
+Store Page Management: Configured and maintained the Steam store page and its assets.
+
+Steamworks Configuration: Managed achievements, game settings, and publishing configurations.
+
+Build Management: Prepared and uploaded Windows and Linux builds.
+
+Release Management: Handled publishing preparation and release-related tasks.
+
+6. Screenshots & Gameplay
+
+Gameplay Trailer
+
+<p align="center">
+  <a href="YOUR_YOUTUBE_LINK">
+    <img src="https://img.youtube.com/vi/YOUR_VIDEO_ID/maxresdefault.jpg" width="85%" />
+  </a>
+</p>
+
+Screenshots
+
+<p align="center">
+  <img src="YOUR_IMAGE_1" width="49%" />
+  <img src="YOUR_IMAGE_2" width="49%" />
+  <img src="YOUR_IMAGE_3" width="49%" />
+  <img src="YOUR_IMAGE_4" width="49%" />
+</p>
+
+7. What I Learned
+
+Working on Cryo Still gave me the opportunity to experience a much broader part of game development beyond programming.
+
+End-to-End Game Development: Gained experience throughout the development process, from gameplay implementation to preparing a game for release.
+
+Independent Problem Solving: Took ownership of the programming side and solved technical challenges across different gameplay systems.
+
+Steam Publishing: Learned how to configure, manage, and publish a game through Steamworks.
+
+Marketing & Communication: Gained practical experience in social media content creation and promoting an indie game.
+
+Cross-functional Development: Developed a better understanding of how programming, game design, marketing, and publishing work together.
+
+<p align="center">
+  <a href="YOUR_STEAM_LINK">
+    <img src="https://img.shields.io/badge/PLAY%20ON-STEAM-171A21?style=for-the-badge&logo=steam&logoColor=white" />
+  </a>
+</p>
 
 <br />
 <br />
