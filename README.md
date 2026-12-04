@@ -67,77 +67,18 @@ Currently working on inde game development.
 Cryo Still is a 3D adventure game set in frozen ruins, where heat is your most valuable resource.
 Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, and find your way out before the cold takes over.
 
-**My Contribution**
-- **Gameplay Programming:** Designed and implemented the core gameplay mechanics and player systems using Godot.
-- **System Development:** Developed game systems including heat management, enemy AI, interaction, save/load, and game progression.
-- **Marketing & Promotion:** Managed the game's Instagram account and created promotional content.
+### My Contribution
+- **Gameplay Programming:** Designed and implemented the core gameplay mechanics, including PlayerState, HeatSystem, SoundDetection, Enemy AI and Interaction.
+- **System Pattern Development:** Developed game systems including Save/Load, SceneLoader, CutSceneManager.
+- **Marketing & Promotion:** Creating promotional content for project Instagram.
 - **Steam Publishing:** Configured and maintained the Steam store page, managed Steamworks settings, and handled build uploads and release preparation.
 
-As the team's sole programmer, I was responsible for all gameplay programming and system implementation. Beyond development, I also took part in the game's marketing, social media content creation, and Steam publishing process.
+<details>
+  <summary>More Details about My Works </summary>
+  
+### Gameplay Development
 
-My responsibilities covered three main areas:
 
-Gameplay and system development
-
-Marketing and promotional content creation
-
-Steam store management and release preparation
-
-3. Gameplay Development
-
-Responsible for the implementation of all gameplay mechanics and core game systems.
-
-Player Mechanics
-
-Player movement and state machine
-
-Climbing, vaulting, hanging, and jumping mechanics
-
-Player interactions and environmental interactions
-
-Gameplay Systems
-
-Heat resource management
-
-Enemy AI and sound-based detection
-
-Save and load system
-
-Tutorial system and gameplay progression
-
-Game state and scene management
-
-UI systems and localization
-
-Technical Implementation
-
-Godot signals and event-driven architecture
-
-AnimationPlayer-based gameplay and cinematic sequences
-
-Shader-based visual effects and interaction outlines
-
-4. Marketing & Promotion
-
-Contributed to the game's marketing and online presence.
-
-Social Media Management: Managed the game's Instagram account.
-
-Content Creation: Created gameplay videos, promotional visuals, and social media posts.
-
-Game Promotion: Presented gameplay features and shared development updates to attract potential players.
-
-5. Steam Publishing
-
-Managed the game's Steam publishing workflow through Steamworks.
-
-Store Page Management: Configured and maintained the Steam store page and its assets.
-
-Steamworks Configuration: Managed achievements, game settings, and publishing configurations.
-
-Build Management: Prepared and uploaded Windows and Linux builds.
-
-Release Management: Handled publishing preparation and release-related tasks.
 
 6. Screenshots & Gameplay
 
@@ -181,6 +122,7 @@ Cross-functional Development: Developed a better understanding of how programmin
 <br />
 <br />
 
+</details>
 ---
 
 # Internship Experiences — Hovi (Finland)
