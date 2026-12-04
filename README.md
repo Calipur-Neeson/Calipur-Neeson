@@ -47,26 +47,18 @@ Currently working on inde game development.
 
 ### Project Overview
 
-<p align="center">
-  <strong>Team Size</strong> · 5 Members
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <strong>Development Period</strong> · 3.5 Months
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <strong>Release Date</strong> · 15 December 2026
-</p>
-
 <table align="center">
   <tr>
     <td align="center" width="180">
-      <strong>TEAM SIZE</strong><br>
+      <strong>Team Size</strong><br>
       5 Members
     </td>
     <td align="center" width="180">
-      <strong>DEVELOPMENT</strong><br>
+      <strong>Development Period</strong><br>
       3.5 Months
     </td>
     <td align="center" width="180">
-      <strong>RELEASE DATE</strong><br>
+      <strong>Release Date</strong><br>
       15 December 2026
     </td>
   </tr>
