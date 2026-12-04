@@ -74,7 +74,7 @@ Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, a
 - **Steam Publishing:** Configured and maintained the Steam store page, managed Steamworks settings, and handled build uploads and release preparation.
 
 <details>
-  <summary><p><strong><span style="color: #2C98ED;">More Details about My Works</span></strong></p> </summary>
+  <summary>—————— More Details about My Works ——————</summary>
   
 ### Gameplay Development
 
