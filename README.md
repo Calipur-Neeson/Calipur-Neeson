@@ -53,7 +53,8 @@ Key Responsibilities：
 </p>
 
 ---
-
+<details>
+  <summary>More Projects Experience </summary>
 # Project Experiences 
 ## 💻🚥🚗🚚🚛 Unity DOTS Traffic Simulation
 
@@ -252,5 +253,5 @@ Bounce through challenging obstacles, navigate unpredictable platforms, avoid de
 
 **[▶ Play on itch.io](https://calipurn-neeson.itch.io/yoink)**
 
-
+</details>
 
