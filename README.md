@@ -94,8 +94,8 @@ Implemented a third-person player controller supporting various movement, includ
 I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="59%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="39%" />
   <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
   <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
 </p>
