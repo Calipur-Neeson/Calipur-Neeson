@@ -88,7 +88,7 @@ Explore an ancient frozen environment, solve puzzles, avoid dangerous enemies, a
 <br />
 <details>
   <summary>▸—— Player Controller & State Machine ——</summary>
-
+<br />
 Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
 
 I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
@@ -102,13 +102,83 @@ I created a custom state machine using a base `BasePlayerState`, class with dedi
 
 </details>
 
+<details>
+  <summary>▸—— Heat Resource System ——</summary>
+<br />
+The heat resource system that gradually decreases over time and directly influences player behavior. Campfires provide heat recovery, reduce heat loss while the player is nearby, while enemies will drain your heat. 
+
+The main challenge was managing heat depletion when multiple enemies could attack the player simultaneously. I applied encapsulation by keeping the heat value and its modification logic within `HeatSystem`. Other systems interact with the resource through the `InterveneHeat()` method instead of modifying currentHeat directly. This centralizes resource management and ensures that changes from multiple sources are handled consistently.
 
 <p align="center">
-  <img src="YOUR_IMAGE_1" width="49%" />
-  <img src="YOUR_IMAGE_2" width="49%" />
-  <img src="YOUR_IMAGE_3" width="49%" />
-  <img src="YOUR_IMAGE_4" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat1.gif" width="40%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat2.gif" width="40%" />
 </p>
+
+</details>
+
+<details>
+  <summary>▸—— Enemy AI & Sound Detection ——</summary>
+<br />
+Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+
+I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+
+<p align="center">
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+</p>
+
+</details>
+
+<details>
+  <summary>▸—— Game State Management ——</summary>
+<br />
+Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+
+I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+
+<p align="center">
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+</p>
+
+</details>
+
+<details>
+  <summary>▸—— Multi-thread Scene Loader ——</summary>
+<br />
+Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+
+I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+
+<p align="center">
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+</p>
+
+</details>
+
+<details>
+  <summary>▸—— CutScene Manager ——</summary>
+<br />
+Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+
+I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+
+<p align="center">
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+</p>
+
+</details>
 
 </details>
 
