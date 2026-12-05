@@ -110,8 +110,22 @@ The heat resource system that gradually decreases over time and directly influen
 The main challenge was managing heat depletion when multiple enemies could attack the player simultaneously. I applied encapsulation by keeping the heat value and its modification logic within `HeatSystem`. Other systems interact with the resource through the `InterveneHeat()` method instead of modifying currentHeat directly. This centralizes resource management and ensures that changes from multiple sources are handled consistently.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat1.gif" width="40%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat2.gif" width="40%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat1.gif" width="30%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Heat/heat2.gif" width="30%" />
+</p>
+
+</details>
+
+<details>
+  <summary>▸—— Interaction System ——</summary>
+<br />
+Interaction system that allows players to interact with environmental objects, pick up and drop items, and throw objects. The system also provides visual feedback through interaction prompts and shader-based outlines when an object is targeted.
+
+Designed the system using inheritance, with `BaseInteractable` serving as the parent class for shared interaction behavior and `BasePickable` extending it with item-specific functionality. This structure reduces code duplication and makes it easier to create new interactable objects while reusing common functionality.
+
+<p align="center">
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Interaction/flowchart.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Interaction/pick.gif" width="49%" />
 </p>
 
 </details>
