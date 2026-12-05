@@ -147,15 +147,13 @@ The sound detection system using signal-based communication and physics raycasts
 <details>
   <summary>▸—— Game State Management ——</summary>
 <br />
-Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+The `GameManager` centralize manage global game states, including menu, gameplay, pause, game over, restart, and cutscenes. It also detects whether the player is using a keyboard and mouse or a controller, allowing the interface to adapt to the current input device.
 
-I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+I Used an autoload singleton with signal-based communication to notify other systems of game state and input mode changes. This keeps global state management centralized while reducing direct dependencies between systems, making the overall architecture easier to maintain and extend.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/1.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/2.png" width="49%" />
 </p>
 
 </details>
@@ -163,15 +161,13 @@ I created a custom state machine using a base `BasePlayerState`, class with dedi
 <details>
   <summary>▸—— Multi-thread Scene Loader ——</summary>
 <br />
-Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+This threaded scene loading system with a dedicated loading screen, featuring real-time progress updates, transition animations, and player-controlled scene entry.
 
-I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+Using Godot's `ResourceLoader.load_threaded_request()` to load scenes in the background while keeping the main thread responsive. Separated scene loading logic from the loading screen UI and connected them through signals, making the loading process more modular and providing a smoother transition between scenes.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/tween.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/SceneLoad.gif" width="49%" />
 </p>
 
 </details>
@@ -179,15 +175,12 @@ I created a custom state machine using a base `BasePlayerState`, class with dedi
 <details>
   <summary>▸—— CutScene Manager ——</summary>
 <br />
-Implemented a third-person player controller supporting various movement, including walking, running, jumping, falling, crouching, vaulting, hanging, climbing, picking, aiming and throwing.
+The cutscene management system to control cinematic camera transitions, including smooth camera movement, camera switching, letterbox effects, and fade-to-black transitions.
 
-I created a custom state machine using a base `BasePlayerState`, class with dedicated `Enter()`, `Exit()`, `PreUpdate()`, and `Update()` methods. State transitions are handled through `ChangePlayerState()` frome `Player`, while animations are controlled separately through AnimationTree parameters. This separation keeps gameplay logic independent from animation logic, making player behaviors easier to manage, extend, and maintain.
+Used Godot's Tween system to animate camera transforms and visual effects, while coordinating game state changes through GameManager. This keeps cutscene control centralized and allows cinematic sequences to be triggered and managed independently from regular gameplay.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player1.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/player2.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/climb.gif" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Player/vault.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/cutScene.gif" width="80%" />
 </p>
 
 </details>
