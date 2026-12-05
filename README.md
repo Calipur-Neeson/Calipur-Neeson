@@ -152,8 +152,8 @@ The `GameManager` centralize manage global game states, including menu, gameplay
 I Used an autoload singleton with signal-based communication to notify other systems of game state and input mode changes. This keeps global state management centralized while reducing direct dependencies between systems, making the overall architecture easier to maintain and extend.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/1.png" width="39%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/2.png" width="59%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/1.png" width="44%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/2.png" width="54%" />
 </p>
 
 </details>
