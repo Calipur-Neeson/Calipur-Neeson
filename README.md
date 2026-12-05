@@ -152,8 +152,8 @@ The `GameManager` centralize manage global game states, including menu, gameplay
 I Used an autoload singleton with signal-based communication to notify other systems of game state and input mode changes. This keeps global state management centralized while reducing direct dependencies between systems, making the overall architecture easier to maintain and extend.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/1.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/2.png" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/1.png" width="39%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/GameState/2.png" width="59%" />
 </p>
 
 </details>
@@ -166,8 +166,8 @@ This threaded scene loading system with a dedicated loading screen, featuring re
 Using Godot's `ResourceLoader.load_threaded_request()` to load scenes in the background while keeping the main thread responsive. Separated scene loading logic from the loading screen UI and connected them through signals, making the loading process more modular and providing a smoother transition between scenes.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/tween.png" width="49%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/SceneLoad.gif" width="49%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/tween.png" width="29%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/SceneLoad.gif" width="69%" />
 </p>
 
 </details>
