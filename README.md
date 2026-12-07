@@ -166,8 +166,7 @@ This threaded scene loading system with a dedicated loading screen, featuring re
 Using Godot's `ResourceLoader.load_threaded_request()` to load scenes in the background while keeping the main thread responsive. Separated scene loading logic from the loading screen UI and connected them through signals, making the loading process more modular and providing a smoother transition between scenes.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/tween.png" width="29%" />
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/SceneLoad.gif" width="69%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/SceneLoad.gif" width="80%" />
 </p>
 
 </details>
@@ -180,7 +179,8 @@ The cutscene management system to control cinematic camera transitions, includin
 Used Godot's Tween system to animate camera transforms and visual effects, while coordinating game state changes through GameManager. This keeps cutscene control centralized and allows cinematic sequences to be triggered and managed independently from regular gameplay.
 
 <p align="center">
-  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/cutScene.gif" width="80%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/tween.png" width="29%" />
+  <img src="https://github.com/Calipur-Neeson/Calipur-Neeson/blob/main/Cryo%20Still/Scene/cutScene.gif" width="69%" />
 </p>
 
 </details>
